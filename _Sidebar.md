@@ -1,0 +1,1 @@
+# tomba kanssa est une ville et une sous-préfecture de Guinée rattaché à la préfecture de Siguiri et la région de kankan 
